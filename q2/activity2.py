@@ -6,6 +6,7 @@
 
 #c.) How does the code in 2.2 demonstrate polymorphism?
 #The "start_trip()" can handle all three objects without needing separate functions for each one. This is possible because they all have a move() method, even if they all behave diffferently
+
 class Car:
 def move(self):
 print("The car drives on the road.")
